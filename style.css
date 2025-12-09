@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+}
+
+.header {
+    text-align: center;
+}
+
+#logo {
+    width: 300px;
+}
+
+.jumbotron {
+    text-align: center;
+}
+
+
+footer {
+    text-align: center;
+}
